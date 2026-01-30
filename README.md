@@ -7,3 +7,10 @@ Organizations deal with large volumes of PDF documents (reports, manuals, resear
 
 #Objective:
 Build an AI system that can understand document context and answer user questions accurately without manual searching.
+
+#Solution Overview:
+Developed an interactive PDF chatbot that:
+Extracts and processes PDF content
+Converts text into vector embeddings
+Retrieves the most relevant document chunks
+Generates precise, context-aware answers using an LLM
